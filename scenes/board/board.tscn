@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://do1odkoo8fqio"]
+
+[ext_resource type="Script" uid="uid://cf66i88xpsdkb" path="res://scenes/board/board.gd" id="1_jnyf0"]
+[ext_resource type="Texture2D" uid="uid://6pr505avs7k3" path="res://assets/sprites/chess_board.png" id="1_s78fa"]
+
+[node name="Board" type="Node2D"]
+script = ExtResource("1_jnyf0")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_s78fa")
+centered = false

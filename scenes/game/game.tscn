@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://cru0w48xqybea"]
+
+[ext_resource type="PackedScene" uid="uid://do1odkoo8fqio" path="res://scenes/board/board.tscn" id="1_sul5r"]
+
+[node name="Game" type="Node2D"]
+
+[node name="Background" type="ColorRect" parent="."]
+offset_right = 320.0
+offset_bottom = 240.0
+color = Color(0, 0, 0, 1)
+
+[node name="Board" parent="." instance=ExtResource("1_sul5r")]
+position = Vector2(64, 48)
